@@ -1,0 +1,15 @@
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\bin\Debug\net8.0\GettingStarted.App.exe
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\bin\Debug\net8.0\GettingStarted.App.deps.json
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\bin\Debug\net8.0\GettingStarted.App.runtimeconfig.json
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\bin\Debug\net8.0\GettingStarted.App.dll
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\bin\Debug\net8.0\GettingStarted.App.pdb
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.AssemblyInfoInputs.cache
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.AssemblyInfo.cs
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.csproj.CoreCompileInputs.cache
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.sourcelink.json
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.dll
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\refint\GettingStarted.App.dll
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.pdb
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\GettingStarted.App.genruntimeconfig.cache
+C:\Users\My Pc\Documents\GitHub\csharp-tutorial\GettingStarted\GettingStarted.App\obj\Debug\net8.0\ref\GettingStarted.App.dll
