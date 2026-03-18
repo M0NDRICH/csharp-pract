@@ -40,5 +40,9 @@ class Program
         string word = "Hello world";
 
         #endregion
+
+        Console.WriteLine($"result of modulus {2 % 4}");
+
+        Console.WriteLine($"result of tile calculation {1 % 4 * 16}");
     }
 }

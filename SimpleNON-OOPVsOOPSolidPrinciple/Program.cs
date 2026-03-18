@@ -9,8 +9,26 @@ using SimpleNON_OOPVsOOPSolidPrinciple;
 
 namespace SimpleNONOOPVsOOPSolidPrinciple
 {
+    public delegate int CalcDelegate(int a, int b);
+
+    public interface IAct
+    {
+        int DoExecute(CalcDelegate calc, int a, int b);
+    }
+    class DoPerform : IAct
+    {
+        public int Add (int a, int b)
+        { return a + b; }
+        public int DoExecute(CalcDelegate calc,int a, int b)
+        {
+             int result = calc(a, b);
+            return result;
+        }
+    }
     class Program
     {
+        
+        public void Perform(string word) { Console.WriteLine($"Perform: {word}"); }
         static void Main(string[] args)
         {
             #region -- OPP and SOLID Principle --
@@ -44,6 +62,14 @@ namespace SimpleNONOOPVsOOPSolidPrinciple
             */
             #endregion
             #endregion
+            //string name = "mon";
+            DoPerform perform = new DoPerform();
+
+            CalcDelegate addDelegate = perform.Add;
+            int result = perform.DoExecute(addDelegate, 2, 2);
+            
+            Console.WriteLine($"Calc Add Delegate: {result}");
+            
 
             CreateHostBuilder(args).Build().Run();
 
