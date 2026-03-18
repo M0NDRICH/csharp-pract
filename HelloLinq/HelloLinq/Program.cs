@@ -51,7 +51,7 @@ static void PrintEach<T>(IEnumerable<T> list, string targetName)
     }
 }
 
-static IEnumerable<T> Count<T>(IEnumerable<T> list, Func<T,bool> f)
+static IEnumerable<T> Filter<T>(IEnumerable<T> list, Func<T, bool> f)
 {
     foreach (var item in list)
     {
@@ -70,7 +70,7 @@ var cars = JsonSerializer.Deserialize<IEnumerable<CarData>>(fileContent);
 // Print all cars with at least 4 doors
 IEnumerable<CarData>? carsWithAtLeastFourDoors = cars?.Where(car => car.NumberOfDoors >= 4);
 
-var carsresult = Count(cars!, (n) => n.NumberOfDoors >= 4);
+var carsresult = Filter(cars!, (n) => n.NumberOfDoors >= 4);
 
 //foreach(var car in carsWithAtLeastFourDoors!)
 //{
@@ -80,16 +80,27 @@ var carsresult = Count(cars!, (n) => n.NumberOfDoors >= 4);
 //}
 
 // Print all Mazda cars with at least 4 doors
-var mazdasWithAtLeastFourdoors = cars?.Where(c => c.Make == "Mazda").Where(c => c.NumberOfDoors >= 4);
+//var mazdasWithAtLeastFourdoors = cars?.Where(c => c.Make == "Mazda").Where(c => c.NumberOfDoors >= 4);
 
-foreach (var car in mazdasWithAtLeastFourdoors!)
-{
-    Println($"The Mazda car {car.Model} has {car.NumberOfDoors} doors");
-}
+//foreach (var car in mazdasWithAtLeastFourdoors!)
+//{
+//    Println($"The Mazda car {car.Model} has {car.NumberOfDoors} doors");
+//}
 
+// Print Make + Model for all Makes that start with "M"
+//cars?.Where(car => car.Make!.StartsWith("M"))
+//    .Select(car => $"{car.Make} {car.Model}")
+//    .ToList()
+//    .ForEach(car => Console.WriteLine(car));
 
 //PrintEach(carsresult, "Model");
 
+// Display a list of the 10 most powerful cars (in terms of hp)
+cars.OrderByDescending(car => car.HP)
+    .Take(10)
+    .Select(car => $"{car.Make} {car.Model}")
+    .ToList()
+    .ForEach(car => Println(car));
 class CarData 
 {
     [JsonPropertyName("id")]
